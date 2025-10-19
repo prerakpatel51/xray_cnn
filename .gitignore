@@ -1,0 +1,21 @@
+# Ignore large data artifacts and raw image assets
+dataset/images/
+dataset/raw/
+data/*.zip
+data/*.tar
+data/*.tar.gz
+data/*.tar.xz
+data/*.h5
+data/*.npz
+data/*.npy
+dataset/
+*.h5
+*.pt
+*.pth
+data/
+# Checkpoints, logs, and plots
+checkpoint_*/
+plots/
+logs/
+__pycache__/
+
